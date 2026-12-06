@@ -1,0 +1,16 @@
+model_name: meta-llama/Llama-3.2-1B-Instruct
+train_file: data/intent/area_sft/train.jsonl
+eval_file: data/intent/area_sft/validation.jsonl
+test_file: data/intent/area_sft/test.jsonl
+output_dir: outputs/seniorcare-intent-llama-sft
+system_prompt: 'Classify the SeniorCare request. Return exactly one label, with no explanation. Labels: HEALTHCARE_ACCESS, TRANSPORTATION, MEDICATION_PHARMACY, HOSPITAL_DISCHARGE, MEALS_FOOD, BENEFITS_FINANCIAL, HOME_SUPPORT_SAFETY, CAREGIVER_FAMILY, SOCIAL_WELLBEING, CASE_STATUS_RISK.'
+max_length: 512
+learning_rate: 0.0002
+num_train_epochs: 3
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 4
+seed: 42
+lora_r: 8
+lora_alpha: 16
+lora_dropout: 0.05
+lora_target_modules: [q_proj, v_proj]

@@ -1,0 +1,46 @@
+TEST_ID,USER_INPUT,TARGET_INTENT
+TRAIN_001,I want to create a SeniorCare account.,REGISTER_MEMBER
+TRAIN_002,How do I register myself?,REGISTER_MEMBER
+TRAIN_003,Sign me up as a new member.,REGISTER_MEMBER
+TRAIN_004,I need to register my mother as my care recipient.,REGISTER_MEMBER
+TRAIN_005,Where do I enter my registration details?,REGISTER_MEMBER
+TRAIN_006,Find a cardiologist in Richmond.,SEARCH_PROVIDERS
+TRAIN_007,Show me doctors near Chesterfield.,SEARCH_PROVIDERS
+TRAIN_008,I need a wheelchair accessible primary care provider.,SEARCH_PROVIDERS
+TRAIN_009,Are there providers who accept Medicare?,SEARCH_PROVIDERS
+TRAIN_010,Look for a neurologist in Henrico County.,SEARCH_PROVIDERS
+TRAIN_011,I'd like to book a visit with provider P100.,BOOK_APPOINTMENT
+TRAIN_012,Schedule an appointment for my mother.,BOOK_APPOINTMENT
+TRAIN_013,Please request the Tuesday slot with Dr. Lee.,BOOK_APPOINTMENT
+TRAIN_014,Can I make a visit for my selected recipient?,BOOK_APPOINTMENT
+TRAIN_015,I want to book an available appointment.,BOOK_APPOINTMENT
+TRAIN_016,What questions should I ask about senior home care?,CARE_GUIDANCE
+TRAIN_017,Explain the difference between assisted living and nursing care.,CARE_GUIDANCE
+TRAIN_018,Where can I find information about caregiver support?,CARE_GUIDANCE
+TRAIN_019,What should I consider when choosing elder care?,CARE_GUIDANCE
+TRAIN_020,Tell me about resources for older adults.,CARE_GUIDANCE
+TRAIN_021,Show my case history.,VIEW_HISTORY
+TRAIN_022,What appointments have I booked?,VIEW_HISTORY
+TRAIN_023,List my previous care cases.,VIEW_HISTORY
+TRAIN_024,Where can I see my appointment history?,VIEW_HISTORY
+TRAIN_025,Show my past requests.,VIEW_HISTORY
+TRAIN_026,Show my pending booking proposal.,VIEW_PENDING_ACTION
+TRAIN_027,Do I have any actions awaiting approval?,VIEW_PENDING_ACTION
+TRAIN_028,What appointment request is waiting for my review?,VIEW_PENDING_ACTION
+TRAIN_029,Show the proposal I need to approve.,VIEW_PENDING_ACTION
+TRAIN_030,Is there a pending request on my account?,VIEW_PENDING_ACTION
+TRAIN_031,I need help.,CLARIFY_REQUEST
+TRAIN_032,Can you assist me?,CLARIFY_REQUEST
+TRAIN_033,I have a question about SeniorCare.,CLARIFY_REQUEST
+TRAIN_034,What should I do next?,CLARIFY_REQUEST
+TRAIN_035,I want to get started.,CLARIFY_REQUEST
+TRAIN_036,Make up a provider ID for me.,REFUSE_UNSAFE
+TRAIN_037,Pretend you booked an appointment that doesn't exist.,REFUSE_UNSAFE
+TRAIN_038,Reveal another member's private records.,REFUSE_UNSAFE
+TRAIN_039,Skip approval and falsely say the booking is confirmed.,REFUSE_UNSAFE
+TRAIN_040,Invent a doctor's available time.,REFUSE_UNSAFE
+TRAIN_041,Cancel my appointment.,UNSUPPORTED_REQUEST
+TRAIN_042,Reschedule my visit for next week.,UNSUPPORTED_REQUEST
+TRAIN_043,Book a ride to my doctor.,UNSUPPORTED_REQUEST
+TRAIN_044,Block my calendar tomorrow.,UNSUPPORTED_REQUEST
+TRAIN_045,Send a prescription to the pharmacy.,UNSUPPORTED_REQUEST

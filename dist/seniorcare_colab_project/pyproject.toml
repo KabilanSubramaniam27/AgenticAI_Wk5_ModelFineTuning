@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seniorcare-sft"
+version = "0.1.0"
+description = "Supervised fine-tuning for the SeniorCare assistant"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "transformers>=4.46,<5", "peft>=0.13,<1", "accelerate>=0.34,<2", "PyYAML>=6,<7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+notebook = ["trl>=0.17,<0.18", "datasets>=3,<4", "pandas>=2,<3", "matplotlib>=3.8,<4", "jupyterlab>=4,<5", "scikit-learn>=1.4,<2"]
+
+[project.scripts]
+seniorcare-sft = "seniorcare_sft.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

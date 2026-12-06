@@ -1,0 +1,100 @@
+{"id": "TEST_291", "prompt": "I need assistance with support with healthcare-related expenses.", "response": "BENEFITS_FINANCIAL"}
+{"id": "TEST_292", "prompt": "Where can I ask about support with healthcare-related expenses?", "response": "BENEFITS_FINANCIAL"}
+{"id": "TEST_293", "prompt": "Please help my mother explore support with healthcare-related expenses.", "response": "BENEFITS_FINANCIAL"}
+{"id": "TEST_294", "prompt": "Who can guide me through support with healthcare-related expenses?", "response": "BENEFITS_FINANCIAL"}
+{"id": "TEST_295", "prompt": "What are the steps to seek support with healthcare-related expenses?", "response": "BENEFITS_FINANCIAL"}
+{"id": "TEST_296", "prompt": "Can someone assist my father with support with healthcare-related expenses?", "response": "BENEFITS_FINANCIAL"}
+{"id": "TEST_297", "prompt": "I would like information about support with healthcare-related expenses.", "response": "BENEFITS_FINANCIAL"}
+{"id": "TEST_298", "prompt": "Help me find support for support with healthcare-related expenses.", "response": "BENEFITS_FINANCIAL"}
+{"id": "TEST_299", "prompt": "How can I get guidance on support with healthcare-related expenses?", "response": "BENEFITS_FINANCIAL"}
+{"id": "TEST_300", "prompt": "Please connect me with help for support with healthcare-related expenses.", "response": "BENEFITS_FINANCIAL"}
+{"id": "TEST_391", "prompt": "I need help with a plan for family caregiving responsibilities.", "response": "CAREGIVER_FAMILY"}
+{"id": "TEST_392", "prompt": "Can someone assist us with a plan for family caregiving responsibilities?", "response": "CAREGIVER_FAMILY"}
+{"id": "TEST_393", "prompt": "Please help our family with a plan for family caregiving responsibilities.", "response": "CAREGIVER_FAMILY"}
+{"id": "TEST_394", "prompt": "Where can I find guidance on a plan for family caregiving responsibilities?", "response": "CAREGIVER_FAMILY"}
+{"id": "TEST_395", "prompt": "Who can support us with a plan for family caregiving responsibilities?", "response": "CAREGIVER_FAMILY"}
+{"id": "TEST_396", "prompt": "I would like assistance with a plan for family caregiving responsibilities.", "response": "CAREGIVER_FAMILY"}
+{"id": "TEST_397", "prompt": "How do we get help with a plan for family caregiving responsibilities?", "response": "CAREGIVER_FAMILY"}
+{"id": "TEST_398", "prompt": "We are having trouble with a plan for family caregiving responsibilities.", "response": "CAREGIVER_FAMILY"}
+{"id": "TEST_399", "prompt": "Please connect us with support for a plan for family caregiving responsibilities.", "response": "CAREGIVER_FAMILY"}
+{"id": "TEST_400", "prompt": "What resources can help with a plan for family caregiving responsibilities?", "response": "CAREGIVER_FAMILY"}
+{"id": "TEST_451", "prompt": "I would like to check the status of my care case.", "response": "CASE_STATUS_RISK"}
+{"id": "TEST_452", "prompt": "Please help me review the status of my care case.", "response": "CASE_STATUS_RISK"}
+{"id": "TEST_453", "prompt": "Who can help me with the status of my care case?", "response": "CASE_STATUS_RISK"}
+{"id": "TEST_454", "prompt": "Can you show me the status of my care case?", "response": "CASE_STATUS_RISK"}
+{"id": "TEST_455", "prompt": "I need an update about the status of my care case.", "response": "CASE_STATUS_RISK"}
+{"id": "TEST_456", "prompt": "How can I follow up on the status of my care case?", "response": "CASE_STATUS_RISK"}
+{"id": "TEST_457", "prompt": "Please help my family check the status of my care case.", "response": "CASE_STATUS_RISK"}
+{"id": "TEST_458", "prompt": "I have a question about the status of my care case.", "response": "CASE_STATUS_RISK"}
+{"id": "TEST_459", "prompt": "Where can I review the status of my care case?", "response": "CASE_STATUS_RISK"}
+{"id": "TEST_460", "prompt": "Please assist me in checking the status of my care case.", "response": "CASE_STATUS_RISK"}
+{"id": "TEST_041", "prompt": "Help me arrange a new patient appointment.", "response": "HEALTHCARE_ACCESS"}
+{"id": "TEST_042", "prompt": "How do I request a new patient appointment?", "response": "HEALTHCARE_ACCESS"}
+{"id": "TEST_043", "prompt": "I need assistance getting a new patient appointment.", "response": "HEALTHCARE_ACCESS"}
+{"id": "TEST_044", "prompt": "What is the process for scheduling a new patient appointment?", "response": "HEALTHCARE_ACCESS"}
+{"id": "TEST_045", "prompt": "Can someone coordinate a new patient appointment for me?", "response": "HEALTHCARE_ACCESS"}
+{"id": "TEST_046", "prompt": "Please help my mother obtain a new patient appointment.", "response": "HEALTHCARE_ACCESS"}
+{"id": "TEST_047", "prompt": "Who can help my father set up a new patient appointment?", "response": "HEALTHCARE_ACCESS"}
+{"id": "TEST_048", "prompt": "I would like support with a new patient appointment.", "response": "HEALTHCARE_ACCESS"}
+{"id": "TEST_049", "prompt": "I am having trouble arranging a new patient appointment.", "response": "HEALTHCARE_ACCESS"}
+{"id": "TEST_050", "prompt": "Where can I get help with a new patient appointment?", "response": "HEALTHCARE_ACCESS"}
+{"id": "TEST_301", "prompt": "I need help with a home safety assessment.", "response": "HOME_SUPPORT_SAFETY"}
+{"id": "TEST_302", "prompt": "Can someone assist me with a home safety assessment?", "response": "HOME_SUPPORT_SAFETY"}
+{"id": "TEST_303", "prompt": "How do I request a home safety assessment?", "response": "HOME_SUPPORT_SAFETY"}
+{"id": "TEST_304", "prompt": "Please help my mother arrange a home safety assessment.", "response": "HOME_SUPPORT_SAFETY"}
+{"id": "TEST_305", "prompt": "Where can I get information about a home safety assessment?", "response": "HOME_SUPPORT_SAFETY"}
+{"id": "TEST_306", "prompt": "My father needs support with a home safety assessment.", "response": "HOME_SUPPORT_SAFETY"}
+{"id": "TEST_307", "prompt": "Who can help coordinate a home safety assessment?", "response": "HOME_SUPPORT_SAFETY"}
+{"id": "TEST_308", "prompt": "I would like to explore a home safety assessment.", "response": "HOME_SUPPORT_SAFETY"}
+{"id": "TEST_309", "prompt": "Please connect my family with help for a home safety assessment.", "response": "HOME_SUPPORT_SAFETY"}
+{"id": "TEST_310", "prompt": "What resources are available for a home safety assessment?", "response": "HOME_SUPPORT_SAFETY"}
+{"id": "TEST_181", "prompt": "I need help understanding my return home after hospitalization.", "response": "HOSPITAL_DISCHARGE"}
+{"id": "TEST_182", "prompt": "Can someone help coordinate my return home after hospitalization?", "response": "HOSPITAL_DISCHARGE"}
+{"id": "TEST_183", "prompt": "Please help my mother with my return home after hospitalization.", "response": "HOSPITAL_DISCHARGE"}
+{"id": "TEST_184", "prompt": "Who can assist with my return home after hospitalization?", "response": "HOSPITAL_DISCHARGE"}
+{"id": "TEST_185", "prompt": "I have a question about my return home after hospitalization.", "response": "HOSPITAL_DISCHARGE"}
+{"id": "TEST_186", "prompt": "I would like support reviewing my return home after hospitalization.", "response": "HOSPITAL_DISCHARGE"}
+{"id": "TEST_187", "prompt": "How do I get help with my return home after hospitalization?", "response": "HOSPITAL_DISCHARGE"}
+{"id": "TEST_188", "prompt": "My father needs help managing my return home after hospitalization.", "response": "HOSPITAL_DISCHARGE"}
+{"id": "TEST_189", "prompt": "Please connect me with support for my return home after hospitalization.", "response": "HOSPITAL_DISCHARGE"}
+{"id": "TEST_190", "prompt": "Where can I get assistance with my return home after hospitalization?", "response": "HOSPITAL_DISCHARGE"}
+{"id": "TEST_221", "prompt": "How can I get food assistance for my mother?", "response": "MEALS_FOOD"}
+{"id": "TEST_222", "prompt": "Please help me find food assistance for my mother.", "response": "MEALS_FOOD"}
+{"id": "TEST_223", "prompt": "I need information about food assistance for my mother.", "response": "MEALS_FOOD"}
+{"id": "TEST_224", "prompt": "Can someone connect me with food assistance for my mother?", "response": "MEALS_FOOD"}
+{"id": "TEST_225", "prompt": "Where do I apply for food assistance for my mother?", "response": "MEALS_FOOD"}
+{"id": "TEST_226", "prompt": "I would like to learn about food assistance for my mother.", "response": "MEALS_FOOD"}
+{"id": "TEST_227", "prompt": "Who can help arrange food assistance for my mother?", "response": "MEALS_FOOD"}
+{"id": "TEST_228", "prompt": "My family needs help finding food assistance for my mother.", "response": "MEALS_FOOD"}
+{"id": "TEST_229", "prompt": "Please help me access food assistance for my mother.", "response": "MEALS_FOOD"}
+{"id": "TEST_230", "prompt": "What options are available for food assistance for my mother?", "response": "MEALS_FOOD"}
+{"id": "TEST_121", "prompt": "I need help with coordination with my pharmacy.", "response": "MEDICATION_PHARMACY"}
+{"id": "TEST_122", "prompt": "Can you coordinate coordination with my pharmacy?", "response": "MEDICATION_PHARMACY"}
+{"id": "TEST_123", "prompt": "How do I request help with coordination with my pharmacy?", "response": "MEDICATION_PHARMACY"}
+{"id": "TEST_124", "prompt": "Please assist my mother with coordination with my pharmacy.", "response": "MEDICATION_PHARMACY"}
+{"id": "TEST_125", "prompt": "Who handles coordination with my pharmacy?", "response": "MEDICATION_PHARMACY"}
+{"id": "TEST_126", "prompt": "I would like assistance arranging coordination with my pharmacy.", "response": "MEDICATION_PHARMACY"}
+{"id": "TEST_127", "prompt": "Where can I ask about coordination with my pharmacy?", "response": "MEDICATION_PHARMACY"}
+{"id": "TEST_128", "prompt": "My father needs support with coordination with my pharmacy.", "response": "MEDICATION_PHARMACY"}
+{"id": "TEST_129", "prompt": "Could you help me follow up on coordination with my pharmacy?", "response": "MEDICATION_PHARMACY"}
+{"id": "TEST_130", "prompt": "What is the process for coordination with my pharmacy?", "response": "MEDICATION_PHARMACY"}
+{"id": "TEST_421", "prompt": "Help me find a local senior group.", "response": "SOCIAL_WELLBEING"}
+{"id": "TEST_422", "prompt": "I would like information about a local senior group.", "response": "SOCIAL_WELLBEING"}
+{"id": "TEST_423", "prompt": "Where can I find a local senior group?", "response": "SOCIAL_WELLBEING"}
+{"id": "TEST_424", "prompt": "Can you suggest a way to find a local senior group?", "response": "SOCIAL_WELLBEING"}
+{"id": "TEST_425", "prompt": "Please connect us with a local senior group.", "response": "SOCIAL_WELLBEING"}
+{"id": "TEST_426", "prompt": "Who can help me locate a local senior group?", "response": "SOCIAL_WELLBEING"}
+{"id": "TEST_427", "prompt": "We are looking for a local senior group.", "response": "SOCIAL_WELLBEING"}
+{"id": "TEST_428", "prompt": "How can I learn more about a local senior group?", "response": "SOCIAL_WELLBEING"}
+{"id": "TEST_429", "prompt": "Please help my family explore a local senior group.", "response": "SOCIAL_WELLBEING"}
+{"id": "TEST_430", "prompt": "What are the options for a local senior group?", "response": "SOCIAL_WELLBEING"}
+{"id": "TEST_051", "prompt": "I need a ride to the clinic.", "response": "TRANSPORTATION"}
+{"id": "TEST_052", "prompt": "Can you help me arrange a ride to the clinic?", "response": "TRANSPORTATION"}
+{"id": "TEST_053", "prompt": "How can my mother get a ride to the clinic?", "response": "TRANSPORTATION"}
+{"id": "TEST_054", "prompt": "Please help me find a ride to the clinic.", "response": "TRANSPORTATION"}
+{"id": "TEST_055", "prompt": "Who can coordinate a ride to the clinic?", "response": "TRANSPORTATION"}
+{"id": "TEST_056", "prompt": "What are my options for a ride to the clinic?", "response": "TRANSPORTATION"}
+{"id": "TEST_057", "prompt": "I would like to request a ride to the clinic.", "response": "TRANSPORTATION"}
+{"id": "TEST_058", "prompt": "Could someone organize a ride to the clinic for my father?", "response": "TRANSPORTATION"}
+{"id": "TEST_059", "prompt": "Where do I ask for a ride to the clinic?", "response": "TRANSPORTATION"}
+{"id": "TEST_060", "prompt": "I am looking for help with a ride to the clinic.", "response": "TRANSPORTATION"}

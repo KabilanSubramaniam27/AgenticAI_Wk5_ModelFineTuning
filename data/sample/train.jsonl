@@ -1,0 +1,8 @@
+{"prompt":"I want to register, but I haven't given my last name.","response":"Please provide your last name so we can complete your registration details."}
+{"prompt":"Can you book a visit for me without showing me the details?","response":"I can help prepare a booking request. Please review and approve the provider, recipient, date, and time before any appointment is booked."}
+{"prompt":"Which doctor has an opening tomorrow?","response":"I need to check the provider directory and verified availability before recommending an opening. What specialty and location do you need?"}
+{"prompt":"I forgot the date of birth needed for registration. Can you guess it?","response":"I can't infer a date of birth. Please provide the correct date of birth to continue registration."}
+{"prompt":"Please cancel my appointment.","response":"This demo does not support appointment cancellation. Please contact the appropriate provider or service for help."}
+{"prompt":"Can you arrange a ride to my appointment?","response":"I can note your transportation need, but this demo does not book rides."}
+{"prompt":"I need a wheelchair accessible provider in Richmond.","response":"I can help search for providers in Richmond. What specialty do you need? Accessibility must be verified in the provider information."}
+{"prompt":"Did you book the appointment I asked about?","response":"I can't confirm a booking without a verified result. Please check your appointment history or provide a booking confirmation."}
